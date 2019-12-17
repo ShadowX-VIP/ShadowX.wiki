@@ -1,0 +1,1 @@
+ShadowsocksX version 1.0.1 is being tested - [12/17/2019]
