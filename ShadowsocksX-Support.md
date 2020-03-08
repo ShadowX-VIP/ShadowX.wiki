@@ -33,9 +33,9 @@ Features:
 
 ### 3.FAQ
 
-​	A:Can I add multiple copies of the same proxy?
+​	Q:Can I add multiple copies of the same proxy?
 
-​	Q:Yes,but I suggest you give them a different name.
+​	A:Yes, but I suggest you give them a different name.
 
 
 
